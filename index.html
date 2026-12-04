@@ -9,13 +9,33 @@
 
     <h1>Pokemon Search</h1>
 
-    <input 
-        type="text" 
-        id="pokemon-search" 
-        placeholder="Search for a Pokemon..."
-    >
+    <form id="search-form">
+        <input
+            type="text"
+            id="pokemon-search"
+            placeholder="Search for a Pokemon..."
+        >
 
-    <button id="search-button">Search</button>
+        <button type="submit">Search</button>
+    </form>
+
+    <p id="status"></p>
+
+    <div id="pokemon-result" hidden>
+        <h2 id="pokemon-name"></h2>
+        <img id="pokemon-image" alt="Pokemon sprite">
+
+        <p id="pokemon-id"></p>
+        <p id="pokemon-types"></p>
+        <p id="pokemon-height"></p>
+        <p id="pokemon-weight"></p>
+        <p id="pokemon-abilities"></p>
+
+        <h3>Base Stats</h3>
+        <ul id="pokemon-stats"></ul>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
 
 </body>
 </html>
