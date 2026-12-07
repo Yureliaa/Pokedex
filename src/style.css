@@ -1,0 +1,158 @@
+/*body */
+body {
+    font-family: sans-serif;
+    background: rgb(180, 110, 224);
+    background: linear-gradient(180deg,rgb(255, 50, 50) 40%, white 100%);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    text-align: center;
+
+}
+
+/*Otsikko */
+.title {
+    color: black;
+    
+}
+
+/* Hakulomake */
+.search-form {
+    padding: 5px;
+    font-size: 16px;
+    /* background-color: white;
+    border-radius: 5px;
+    margin: 10px auto; */
+}
+
+
+/* Hakukenttä */
+.search-form input {
+    font-size: 16px;
+    color: black;
+}
+
+/*Haku-painike */
+.search-button {
+    font-size: 16px;
+}
+
+/*hakupainike hover */
+/*.search-button:hover {}
+
+/* */
+/*.status {}
+
+/* */
+/*.pokemon-result {}
+
+/* Pokemon Nimi */
+.pokemon-name {
+    width: fit-content;
+    margin: 10px auto;
+    padding: 6px 12px;
+    background-color: white;
+    font-size: 40px;
+    border-radius: 8px;
+}
+
+/* Pokemon Sprite */
+/*.pokemon-sprite {
+    /* width: fit-content;
+    margin: 10px auto;
+    padding: 6px 12px;
+    background-color: white;
+    border-radius: 8px; }
+ */
+
+/*pokemon id */
+.pokemon-id {
+    width: fit-content;
+    margin: 10px auto;
+    padding: 6px 12px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+/*pokemon tyypit */
+.pokemon-types {
+    width: fit-content;
+    margin: 10px auto;
+    padding: 6px 12px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+/*pokemon korkeus */
+.pokemon-height {
+    width: fit-content;
+    margin: 10px auto;
+    padding: 6px 12px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+/*pokemon paino */
+.pokemon-weight {
+    width: fit-content;
+    margin: 10px auto;
+    padding: 6px 12px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+/*pokemon abilityt */
+.pokemon-abilities {
+    width: fit-content;
+    margin: 10px auto;
+    padding: 6px 12px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.base-stats {
+    width: fit-content;
+    margin: 10px auto;
+    padding: 6px 12px;
+    background-color: white;
+    border-radius: 8px;
+    list-style: none;
+    padding-left: 0;
+}
+
+/*pokemon tilastot */
+.pokemon-stats {
+    width: fit-content;
+    margin: 10px auto;
+    padding: 12px 12px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.pokemon-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 12px;
+    max-width: 1100px;
+    margin: 20px auto;
+}
+
+.pokemon-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 10px;
+    border-radius: 8px;
+    background: white;
+}
+
+.pokemon-card img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.pokemon-card:hover,
+.pokemon-card:focus-visible {
+    outline: 2px solid #3974d4;
+}

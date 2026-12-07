@@ -3,37 +3,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/src/style.css">
     <title>Pokemon Search</title>
 </head>
 <body>
 
-    <h1>Pokemon Search</h1>
+    <h1 id="pokemon-search-title" class="title">Pokemon Search</h1>
 
-    <form id="search-form">
+    <form id="search-form" class="search-form">
         <input
             type="text"
             id="pokemon-search"
             placeholder="Search for a Pokemon..."
         >
 
-        <button type="submit">Search</button>
+        <button type="submit" class="search-button">Search</button>
     </form>
 
-    <p id="status"></p>
+    <p id="status" class="status"></p>
 
-    <div id="pokemon-result" hidden>
-        <h2 id="pokemon-name"></h2>
-        <img id="pokemon-image" alt="Pokemon sprite">
+    <div id="pokemon-result" class="pokemon-result" hidden>
+        <h2 id="pokemon-name" class="pokemon-name"></h2>
+        <img id="pokemon-image" alt="Pokemon sprite" class="pokemon-sprite">
 
-        <p id="pokemon-id"></p>
-        <p id="pokemon-types"></p>
-        <p id="pokemon-height"></p>
-        <p id="pokemon-weight"></p>
-        <p id="pokemon-abilities"></p>
+        <p id="pokemon-id" class="pokemon-id"></p>
+        <p id="pokemon-types" class="pokemon-types"></p>
+        <p id="pokemon-height" class="pokemon-height"></p>
+        <p id="pokemon-weight" class="pokemon-weight"></p>
+        <p id="pokemon-abilities" class="pokemon-abilities"></p>
 
-        <h3>Base Stats</h3>
-        <ul id="pokemon-stats"></ul>
+        <h3 class="base-stats">Base Stats</h3>
+        <ul id="pokemon-stats" class="pokemon-stats"></ul>
     </div>
+
+    <div id="pokemon-list" class="pokemon-grid" aria-label="Pokémon list"></div>
 
     <script type="module" src="/src/main.ts"></script>
 
