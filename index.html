@@ -7,21 +7,22 @@
     <title>Pokemon Search</title>
 </head>
 <body>
-
+<!-- Otsikko -->
     <h1 id="pokemon-search-title" class="title">Pokemon Search</h1>
 
+<!-- Hakukenttä -->
     <form id="search-form" class="search-form">
         <input
             type="text"
             id="pokemon-search"
             placeholder="Search for a Pokemon..."
         >
-
+<!-- haku nappi -->
         <button type="submit" class="search-button">Search</button>
     </form>
 
     <p id="status" class="status"></p>
-
+<!-- pokemon tiedot -->
     <div id="pokemon-result" class="pokemon-result" hidden>
         <h2 id="pokemon-name" class="pokemon-name"></h2>
         <img id="pokemon-image" alt="Pokemon sprite" class="pokemon-sprite">
@@ -35,8 +36,8 @@
         <h3 class="base-stats">Base Stats</h3>
         <ul id="pokemon-stats" class="pokemon-stats"></ul>
     </div>
-
-    <div id="pokemon-list" class="pokemon-grid" aria-label="Pokémon list"></div>
+<!-- kaikki pokemonit -->
+    <div id="pokemon-list" class="pokemon-grid"></div>
 
     <script type="module" src="/src/main.ts"></script>
 

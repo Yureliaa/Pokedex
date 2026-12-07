@@ -19,9 +19,6 @@ body {
 .search-form {
     padding: 5px;
     font-size: 16px;
-    /* background-color: white;
-    border-radius: 5px;
-    margin: 10px auto; */
 }
 
 
@@ -36,15 +33,6 @@ body {
     font-size: 16px;
 }
 
-/*hakupainike hover */
-/*.search-button:hover {}
-
-/* */
-/*.status {}
-
-/* */
-/*.pokemon-result {}
-
 /* Pokemon Nimi */
 .pokemon-name {
     width: fit-content;
@@ -54,15 +42,6 @@ body {
     font-size: 40px;
     border-radius: 8px;
 }
-
-/* Pokemon Sprite */
-/*.pokemon-sprite {
-    /* width: fit-content;
-    margin: 10px auto;
-    padding: 6px 12px;
-    background-color: white;
-    border-radius: 8px; }
- */
 
 /*pokemon id */
 .pokemon-id {
@@ -109,6 +88,7 @@ body {
     border-radius: 8px;
 }
 
+/* base stats */
 .base-stats {
     width: fit-content;
     margin: 10px auto;
@@ -128,6 +108,8 @@ body {
     border-radius: 8px;
 }
 
+
+/* Pokemon ruudukko */
 .pokemon-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
@@ -136,6 +118,7 @@ body {
     margin: 20px auto;
 }
 
+/* yksittäiset pokemon kortit */
 .pokemon-card {
     display: flex;
     flex-direction: column;
@@ -146,12 +129,13 @@ body {
     background: white;
 }
 
+/* Pokemon mini kuvat */
 .pokemon-card img {
     width: 100px;
     height: 100px;
     object-fit: contain;
 }
-
+/*hover ominaisuus*/
 .pokemon-card:hover,
 .pokemon-card:focus-visible {
     outline: 2px solid #3974d4;
